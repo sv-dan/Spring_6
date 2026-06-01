@@ -29,7 +29,7 @@ public class Init extends AbstractAnnotationConfigDispatcherServletInitializer {
     protected Filter[] getServletFilters() {
         CharacterEncodingFilter filter = new CharacterEncodingFilter();
         filter.setEncoding("UTF-8");
-        filter.setForceEncoding(true); // Принудительно для request и response
+        filter.setForceEncoding(true);
         return new Filter[]{filter};
     }
 }

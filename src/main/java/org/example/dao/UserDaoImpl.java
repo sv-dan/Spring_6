@@ -40,4 +40,6 @@ public class UserDaoImpl implements UserDao{
     public User getUser(Long id) {
         return entityManager.find(User.class, id);
     }
+
 }
+
